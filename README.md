@@ -1,16 +1,4 @@
-# Hi, I'm Aeen 👋
-
-🛠️ **Product builder at [Jabama](https://www.jabama.com/)** · [Software Editions ↗](https://a-k-6.github.io/)
-
-I build tools for the little things I keep doing. Checking how long I have before a meeting. Finding something I copied two minutes ago. Figuring out which app is eating my bandwidth.
-
-Lately, I’ve been going back through my open-source projects and making them simpler, one release at a time.
-
-![Rust](https://img.shields.io/badge/Rust-24292f?logo=rust&logoColor=white&style=flat-square)
-![Swift](https://img.shields.io/badge/Swift-E64B29?logo=swift&logoColor=white&style=flat-square)
-![Kotlin](https://img.shields.io/badge/Kotlin-7044CE?logo=kotlin&logoColor=white&style=flat-square)
-![Go](https://img.shields.io/badge/Go-007F97?logo=go&logoColor=white&style=flat-square)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square)
+[![Aeen Karimian — Small software, getting better.](aeen.svg)](https://a-k-6.github.io/)
 
 ## Start here
 
@@ -51,4 +39,4 @@ I’m exploring how much can run locally, from a clipboard that lives entirely i
 
 Found a rough edge? Open an issue in the project and tell me what you were trying to do. I’d especially like to hear which step you’d remove.
 
-[Software Editions](https://a-k-6.github.io/) · [All repositories](https://github.com/A-K-6?tab=repositories)
+[Personal website](https://a-k-6.github.io/) · [All repositories](https://github.com/A-K-6?tab=repositories)
