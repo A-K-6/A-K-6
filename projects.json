@@ -7,16 +7,16 @@
     "group": 0,
     "description": "A focus timer that fits around your calendar. Free and open source for Android, macOS and Linux.",
     "release": {
-      "date": "2026-12-21T10:09:36Z",
-      "tag": "v0.9.7",
-      "url": "https://github.com/A-K-6/time-left/releases/tag/v0.9.7",
-      "note": "Review the time you actually spent",
-      "sha": "12e82e3f73ed1805461cc63df96296a6f0e6505d"
+      "date": "2026-12-21T20:20:46Z",
+      "tag": "v0.9.11",
+      "url": "https://github.com/A-K-6/time-left/releases/tag/v0.9.11",
+      "note": "Chrome time on Android phones and tablets",
+      "sha": "fae2b6f3f9acf5f04f0de5e165919755622bd528"
     },
     "commit": {
-      "date": "2026-12-21T10:18:21Z",
-      "sha": "544fd5009363fe1cc364ac97200f59161a70e518",
-      "url": "https://github.com/A-K-6/time-left/commit/544fd5009363fe1cc364ac97200f59161a70e518"
+      "date": "2026-12-21T20:29:00Z",
+      "sha": "e51df85129861c4ce73a107dfd91b98ddf8a6b71",
+      "url": "https://github.com/A-K-6/time-left/commit/e51df85129861c4ce73a107dfd91b98ddf8a6b71"
     }
   },
   {

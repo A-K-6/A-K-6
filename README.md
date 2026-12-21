@@ -26,13 +26,13 @@ I’m exploring how much can run locally, from a clipboard that lives entirely i
 
 **Recent code updates**
 
-- 2026-12-21 · [Time Left](https://github.com/A-K-6/time-left/commit/544fd5009363fe1cc364ac97200f59161a70e518)
+- 2026-12-21 · [Time Left](https://github.com/A-K-6/time-left/commit/e51df85129861c4ce73a107dfd91b98ddf8a6b71)
 - 2026-11-15 · [FeatherClip](https://github.com/A-K-6/featherclip/commit/c9ac2c070eeffabcdb30f852f875e050011eb0ff)
 - 2026-10-23 · [Rust Embedding Runtime](https://github.com/A-K-6/rust-embedding-runtime/commit/6bb5c6470f7a5086482ae5e242a34c007652215f)
 
 ## Latest releases
 
-- 2026-12-21 · [Time Left v0.9.7](https://github.com/A-K-6/time-left/releases/tag/v0.9.7) — Review the time you actually spent
+- 2026-12-21 · [Time Left v0.9.11](https://github.com/A-K-6/time-left/releases/tag/v0.9.11) — Chrome time on Android phones and tablets
 - 2026-11-15 · [FeatherClip v2.0.1](https://github.com/A-K-6/featherclip/releases/tag/v2.0.1) — Focus the Mac popup and search when opened, while remembering the original paste destination.
 - 2026-10-21 · [Rust Embedding Runtime v0.3.0](https://github.com/A-K-6/rust-embedding-runtime/releases/tag/v0.3.0) — F32 CPU inference now uses pinned AOCL-DLP kernels with persistent weight reordering on Linux AMD64.
 - 2026-09-07 · [V2Ray Scrapper v2.1.0](https://github.com/A-K-6/v2ray_scrapper/releases/tag/v2.1.0) — Standalone v2rays CLI — no Docker or Redis required.
