@@ -1,0 +1,156 @@
+[
+  {
+    "repo": "time-left",
+    "name": "Time Left",
+    "icon": "⏳",
+    "url": "https://a-k-6.github.io/time-left/",
+    "group": 0,
+    "description": "A focus timer that fits around your calendar. Free and open source for Android, macOS and Linux.",
+    "release": {
+      "date": "2026-12-21T10:09:36Z",
+      "tag": "v0.9.7",
+      "url": "https://github.com/A-K-6/time-left/releases/tag/v0.9.7",
+      "note": "Review the time you actually spent",
+      "sha": "12e82e3f73ed1805461cc63df96296a6f0e6505d"
+    },
+    "commit": {
+      "date": "2026-12-21T10:18:21Z",
+      "sha": "544fd5009363fe1cc364ac97200f59161a70e518",
+      "url": "https://github.com/A-K-6/time-left/commit/544fd5009363fe1cc364ac97200f59161a70e518"
+    }
+  },
+  {
+    "repo": "featherclip",
+    "name": "FeatherClip",
+    "icon": "🪶",
+    "url": "https://a-k-6.github.io/featherclip/",
+    "group": 0,
+    "description": "A tiny native, memory-only clipboard for macOS and Ubuntu. Swift/AppKit glass and Rust/GTK4. MIT licensed.",
+    "release": {
+      "date": "2026-11-15T21:46:49Z",
+      "tag": "v2.0.1",
+      "url": "https://github.com/A-K-6/featherclip/releases/tag/v2.0.1",
+      "note": "Focus the Mac popup and search when opened, while remembering the original paste destination.",
+      "sha": "c9ac2c070eeffabcdb30f852f875e050011eb0ff"
+    },
+    "commit": {
+      "date": "2026-11-15T21:39:42Z",
+      "sha": "c9ac2c070eeffabcdb30f852f875e050011eb0ff",
+      "url": "https://github.com/A-K-6/featherclip/commit/c9ac2c070eeffabcdb30f852f875e050011eb0ff"
+    }
+  },
+  {
+    "repo": "Daad",
+    "name": "Daad",
+    "icon": "☎️",
+    "url": "https://a-k-6.github.io/Daad/",
+    "group": 0,
+    "description": "A minimal native SIP softphone built with Tauri and PJSIP. macOS Apple Silicon alpha, GPL-3.0-or-later.",
+    "release": {
+      "date": "2026-09-05T18:53:05Z",
+      "tag": "v0.6.0-alpha.2",
+      "url": "https://github.com/A-K-6/Daad/releases/tag/v0.6.0-alpha.2",
+      "note": "Community preview of the native PJSIP alpha for macOS Apple Silicon.",
+      "sha": "6400b4ee67664fb2cd730732495933c3ea58d941"
+    },
+    "commit": {
+      "date": "2026-09-05T18:43:23Z",
+      "sha": "6400b4ee67664fb2cd730732495933c3ea58d941",
+      "url": "https://github.com/A-K-6/Daad/commit/6400b4ee67664fb2cd730732495933c3ea58d941"
+    }
+  },
+  {
+    "repo": "v2ray_scrapper",
+    "name": "V2Ray Scrapper",
+    "icon": "🌐",
+    "url": "https://github.com/A-K-6/v2ray_scrapper",
+    "group": 1,
+    "description": "Collect, test and serve proxy subscriptions with a single Go CLI.",
+    "release": {
+      "date": "2026-09-07T00:29:23Z",
+      "tag": "v2.1.0",
+      "url": "https://github.com/A-K-6/v2ray_scrapper/releases/tag/v2.1.0",
+      "note": "Standalone v2rays CLI — no Docker or Redis required.",
+      "sha": "87ee08d49bca1c4a4372ced2dbcb182e6c9ca51a"
+    },
+    "commit": {
+      "date": "2026-09-07T00:35:01Z",
+      "sha": "4eeed33f04032d2e7171547baed57302e7fd06c5",
+      "url": "https://github.com/A-K-6/v2ray_scrapper/commit/4eeed33f04032d2e7171547baed57302e7fd06c5"
+    },
+    "feed": "https://github.com/A-K-6/v2ray_scrapper_repo"
+  },
+  {
+    "repo": "NetMonitor",
+    "name": "NetMonitor",
+    "icon": "📡",
+    "url": "https://github.com/A-K-6/NetMonitor",
+    "group": 1,
+    "description": "Watch Linux network traffic in real time from the terminal with eBPF.",
+    "release": {
+      "date": "2026-03-25T21:45:09Z",
+      "tag": "v0.1.0-beta.2",
+      "url": "https://github.com/A-K-6/NetMonitor/releases/tag/v0.1.0-beta.2",
+      "note": "",
+      "sha": "cff05f06709cc10553639894aef25655b1465bd3"
+    },
+    "commit": {
+      "date": "2026-04-23T21:08:34Z",
+      "sha": "82d8e067ec6a2fd04e97cbbaf438c270b451f82b",
+      "url": "https://github.com/A-K-6/NetMonitor/commit/82d8e067ec6a2fd04e97cbbaf438c270b451f82b"
+    }
+  },
+  {
+    "repo": "obsidian-finance",
+    "name": "Obsidian Finance",
+    "icon": "🧾",
+    "url": "https://github.com/A-K-6/obsidian-finance",
+    "group": 1,
+    "description": "A minimal, local-first multi-currency personal finance manager for Obsidian",
+    "release": {
+      "date": "2026-07-29T10:51:31Z",
+      "tag": "4.0.0",
+      "url": "https://github.com/A-K-6/obsidian-finance/releases/tag/4.0.0",
+      "note": "Adds one-level subcategories with deliberate selection and planning behavior.",
+      "sha": "b53dd77eed27dde1b93abf53c5155c176ed438b1"
+    },
+    "commit": {
+      "date": "2026-07-29T10:50:03Z",
+      "sha": "b53dd77eed27dde1b93abf53c5155c176ed438b1",
+      "url": "https://github.com/A-K-6/obsidian-finance/commit/b53dd77eed27dde1b93abf53c5155c176ed438b1"
+    }
+  },
+  {
+    "repo": "rust-embedding-runtime",
+    "name": "Rust Embedding Runtime",
+    "icon": "🧠",
+    "url": "https://github.com/A-K-6/rust-embedding-runtime",
+    "group": 1,
+    "description": "A small self-hosted Rust embedding runtime with an OpenAI-compatible API. CPU text embeddings, starting with EmbeddingGemma 2.",
+    "release": {
+      "date": "2026-10-21T22:05:47Z",
+      "tag": "v0.3.0",
+      "url": "https://github.com/A-K-6/rust-embedding-runtime/releases/tag/v0.3.0",
+      "note": "F32 CPU inference now uses pinned AOCL-DLP kernels with persistent weight reordering on Linux AMD64.",
+      "sha": "2589f2648b0c3fb298b89ada332fdd4426ff60b2"
+    },
+    "commit": {
+      "date": "2026-10-23T17:41:28Z",
+      "sha": "6bb5c6470f7a5086482ae5e242a34c007652215f",
+      "url": "https://github.com/A-K-6/rust-embedding-runtime/commit/6bb5c6470f7a5086482ae5e242a34c007652215f"
+    }
+  },
+  {
+    "repo": "codebase-memory-mcp",
+    "name": "Codebase Memory MCP",
+    "icon": "🔎",
+    "url": "https://github.com/A-K-6/codebase-memory-mcp",
+    "group": 1,
+    "description": "Personal fork: upstream CBM plus a local Rust EmbeddingGemma 2 CLI/MCP companion for Linux and macOS.",
+    "commit": {
+      "date": "2026-10-07T12:42:18Z",
+      "sha": "5464b4b6749d9eb555bfe322629a50bc0895a3d2",
+      "url": "https://github.com/A-K-6/codebase-memory-mcp/commit/5464b4b6749d9eb555bfe322629a50bc0895a3d2"
+    }
+  }
+]
