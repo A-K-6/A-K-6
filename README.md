@@ -1,4 +1,4 @@
-[![Aeen Karimian — Small software, getting better.](aeen.svg)](https://a-k-6.github.io/)
+[![Aeen Karimian](aeen-karimian.svg)](https://a-k-6.github.io/)
 
 ## Start here
 
